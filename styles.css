@@ -1821,3 +1821,6 @@ nav.sf-col.sf-group .sf-head { grid-column: auto; }
 .arc-stage { perspective: none; }
 .arc-ring { transform-style: flat; }
 .ac { will-change: transform; }
+
+/* final word: open menu keeps the close button on the right (the nav theme switch that used to push it moved to the footer) */
+@media (max-width: 1024px) { .nav.open .menu-btn { margin-left: auto; } }
