@@ -941,7 +941,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .links .mi { display: none; }
 @media (max-width: 1024px) {
   .nav.open .links a { display: flex; align-items: center; gap: 14px; padding: 12px 0; border-top: 0; }
-  .nav.open .links .mi { display: block; width: 20px; height: 20px; fill: currentColor; stroke: none; opacity: .7; flex: none; }
+  .nav.open .links .mi { display: block; width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; opacity: .7; flex: none; }
 }
 /* Say hi lives inside the hamburger menu on iPad and phone */
 @media (max-width: 1024px) {

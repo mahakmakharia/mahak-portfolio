@@ -45,7 +45,6 @@ Every change should follow these rules. The live values sit at the end of `style
 
 ## Icons
 - Always filled, never outlined.
-- One pack: Remix Icon, fill style (github.com/Remix-Design/RemixIcon). Only the Substack, TypeScript, Elasticsearch and Nunjucks logos come from Simple Icons, because Remix does not have them.
 - Interface icons 20px, social icons 18px.
 - Tool logos are single colour, with no animation.
 
