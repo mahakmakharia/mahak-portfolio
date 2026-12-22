@@ -941,7 +941,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .links .mi { display: none; }
 @media (max-width: 1024px) {
   .nav.open .links a { display: flex; align-items: center; gap: 14px; padding: 12px 0; border-top: 0; }
-  .nav.open .links .mi { display: block; width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; opacity: .7; flex: none; }
+  .nav.open .links .mi { display: block; width: 20px; height: 20px; fill: currentColor; stroke: none; opacity: .7; flex: none; }
 }
 /* Say hi lives inside the hamburger menu on iPad and phone */
 @media (max-width: 1024px) {
@@ -1444,8 +1444,8 @@ html.menu-lock .toast { bottom: calc(max(28px, env(safe-area-inset-bottom)) + 12
 .wins-list li span.w-thumb { display: none; }
 @media (max-width: 960px) { .wins-list li span.w-thumb { display: block; } }
 /* one button size everywhere */
-.btn, .btn-sm, .btn:not(.btn-sm), .hero-cta .btn, .mp-cta, .posts-more .btn, .arc .btn-soft, .nav .btn-sm, .nav.open .btn-sm { height: 48px; padding: 0 24px; font-size: 15px; font-weight: 500; border-radius: 12px; }
-@media (max-width: 640px) { .btn, .btn-sm, .btn:not(.btn-sm), .hero-cta .btn, .mp-cta, .posts-more .btn, .arc .btn-soft { height: 48px; padding: 0 22px; font-size: 15px; } }
+.btn, .btn-sm, .btn:not(.btn-sm), .hero-cta .btn, .mp-cta, .posts-more .btn, .arc .btn-soft, .nav .btn-sm, .nav.open .btn-sm { height: 48px; padding: 0 24px; font-size: 16px; font-weight: 500; border-radius: 12px; }
+@media (max-width: 640px) { .btn, .btn-sm, .btn:not(.btn-sm), .hero-cta .btn, .mp-cta, .posts-more .btn, .arc .btn-soft { height: 48px; padding: 0 22px; font-size: 16px; } }
 /* navbar height gives the standard button room */
 .nav.scrolled .nav-in { height: 64px; padding: 0 8px 0 22px; }
 @media (max-width: 640px) { .nav-in, .nav.scrolled .nav-in { height: 60px; } .nav.scrolled .nav-in { padding: 0 8px 0 16px; } }
@@ -1588,7 +1588,7 @@ html[data-theme-pref="system"] .tp-system, html[data-theme-pref="dark"] .tp-dark
 .hero-cta { display: inline-grid; grid-auto-flow: column; grid-auto-columns: 1fr; }
 @media (max-width: 640px) { .hero-cta { display: grid; grid-auto-flow: row; width: 100%; } }
 /* arrow glyph must not change the inner spacing */
-.btn { line-height: 18px; } .btn .arr { display: inline-block; line-height: 18px; height: 18px; font-size: 15px; }
+.btn { line-height: 18px; } .btn .arr { display: inline-block; line-height: 18px; height: 18px; font-size: 16px; }
 /* footer: pages grouped into Work and About columns */
 nav.sf-col.sf-group { display: flex; flex-direction: column; gap: 10px; }
 nav.sf-col.sf-group .sf-head { grid-column: auto; }
@@ -1824,3 +1824,8 @@ nav.sf-col.sf-group .sf-head { grid-column: auto; }
 
 /* final word: open menu keeps the close button on the right (the nav theme switch that used to push it moved to the footer) */
 @media (max-width: 1024px) { .nav.open .menu-btn { margin-left: auto; } }
+
+/* Off screen: "See more on X" is the primary button. The section is always dark, so it takes the white fill in both themes. */
+.arc .btn:not(.btn-soft), [data-theme="dark"] .arc .btn:not(.btn-soft) { background: #eeeeea; color: var(--dark); box-shadow: 0 10px 30px -14px rgba(95,224,192,.45); }
+.arc .btn .arr { transition: transform .25s ease; }
+.arc .btn:hover .arr { transform: translate(2px, -2px); }
